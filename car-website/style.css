@@ -1,0 +1,27 @@
+body{
+    margin:0;
+    padding:0;
+    background:#111;
+    color:white;
+    font-family:Arial;
+}
+
+.container{
+    text-align:center;
+    margin-top:40px;
+}
+
+img{
+    width:700px;
+    border-radius:10px;
+}
+
+button{
+    padding:12px 25px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+}
